@@ -1,0 +1,378 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Asim Sagar Mallick – DevOps &amp; Cloud Engineer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Sora:wght@500;700&display=swap">
+<style>
+:root{--light:0;--sh:0 6px 24px rgba(0,0,0,.28);--bgi:radial-gradient(900px 520px at 88% 0%,rgba(34,211,238,.12),transparent 70%),radial-gradient(760px 520px at 0% 45%,rgba(143,132,255,.12),transparent 70%);--bg:#0a111d;--ink:#e6edf6;--mute:#93a4bd;--accent:#22d3ee;--warm:#8f84ff;--onwarm:#0a111d;--panel:rgba(13,20,33,.74);--rule:rgba(140,170,210,.22);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--light:1;--sh:0 8px 28px rgba(15,27,45,.09);--bgi:radial-gradient(900px 520px at 88% 0%,rgba(14,116,144,.16),transparent 70%),radial-gradient(760px 520px at 0% 45%,rgba(91,75,214,.13),transparent 70%);--bg:#eef2f7;--ink:#0f1b2d;--mute:#4a5b73;--accent:#0e7490;--warm:#5b4bd6;--onwarm:#fff;--panel:rgba(255,255,255,.8);--rule:rgba(15,27,45,.2);color-scheme:light}}
+:root[data-theme="light"]{--light:1;--sh:0 8px 28px rgba(15,27,45,.09);--bgi:radial-gradient(900px 520px at 88% 0%,rgba(14,116,144,.16),transparent 70%),radial-gradient(760px 520px at 0% 45%,rgba(91,75,214,.13),transparent 70%);--bg:#eef2f7;--ink:#0f1b2d;--mute:#4a5b73;--accent:#0e7490;--warm:#5b4bd6;--onwarm:#fff;--panel:rgba(255,255,255,.8);--rule:rgba(15,27,45,.2);color-scheme:light}
+:root[data-theme="dark"]{--light:0;--sh:0 6px 24px rgba(0,0,0,.28);--bgi:radial-gradient(900px 520px at 88% 0%,rgba(34,211,238,.12),transparent 70%),radial-gradient(760px 520px at 0% 45%,rgba(143,132,255,.12),transparent 70%);--bg:#0a111d;--ink:#e6edf6;--mute:#93a4bd;--accent:#22d3ee;--warm:#8f84ff;--onwarm:#0a111d;--panel:rgba(13,20,33,.74);--rule:rgba(140,170,210,.22);color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background-color:var(--bg);background-image:var(--bgi);background-attachment:fixed;color:var(--ink);font:400 17px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:hidden}
+#scene{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,header{position:relative;z-index:1}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--warm);outline-offset:3px}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.1;margin:0}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+nav{display:flex;gap:22px;justify-content:flex-end;padding:20px 0;font-size:15px}
+nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
+.hero{min-height:82vh;display:flex;flex-direction:column;justify-content:center;padding:32px 0 64px}
+.hero h1{font-size:clamp(40px,8vw,84px);font-weight:700;letter-spacing:-.02em;max-width:11ch}
+.hero p{font-size:clamp(18px,2.4vw,22px);color:var(--mute);max-width:34ch;margin:22px 0 30px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:500;border:1px solid var(--rule);background:var(--panel);backdrop-filter:blur(8px)}
+.btn.main{background:linear-gradient(135deg,var(--accent),var(--warm));color:var(--onwarm);border-color:transparent}
+section{padding:56px 0}
+.panel{background:var(--panel);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--rule);padding:44px 0}
+h2{font-size:clamp(26px,4vw,38px);margin-bottom:28px}
+.lead{max-width:60ch;color:var(--mute);margin:0}
+dl{margin:0;display:grid;grid-template-columns:minmax(120px,200px) 1fr;gap:0 28px}
+dt{font:700 15px Sora,sans-serif;color:var(--warm);padding:14px 0;border-top:1px solid var(--rule)}
+dd{margin:0;padding:14px 0;border-top:1px solid var(--rule)}
+.proj{border-top:1px solid var(--rule);padding:22px 0;display:grid;grid-template-columns:minmax(120px,200px) 1fr;gap:6px 28px}
+.proj h3{font-size:20px}.proj .tag{color:var(--warm);font-size:14px}
+.proj p{margin:0 0 8px;max-width:60ch}.proj small{color:var(--mute)}
+.tg{display:grid;grid-template-columns:minmax(120px,200px) 1fr;gap:6px 28px;border-top:1px solid var(--rule);padding:18px 0}.tg h3{font-size:15px;color:var(--warm);padding-top:8px}.chips{display:flex;flex-wrap:wrap;gap:10px}.chip{padding:8px 16px;border:1px solid var(--rule);border-radius:999px;background:var(--panel);transition:transform .2s,border-color .2s}.chip:hover{transform:translateY(-3px);border-color:var(--accent)}
+#bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--warm));z-index:5}
+.tt{background:var(--panel);border:1px solid var(--rule);color:var(--ink);border-radius:999px;padding:3px 14px;cursor:pointer;font:inherit;font-size:14px}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+.pipe{display:flex;flex-wrap:wrap}
+.st{flex:1;min-width:120px;padding:16px 12px 18px;border:1px solid var(--rule);background:var(--panel);text-align:center;font:500 15px Sora,sans-serif;position:relative;margin:0 -1px -1px 0;transition:border-color .3s}
+.st b{display:block;font:400 12px "IBM Plex Sans",sans-serif;color:var(--mute);margin-top:2px}
+.st i{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--accent)}
+.st.run,.st.ok{border-color:var(--accent)}.st.ok::after{content:"\2713";position:absolute;top:6px;right:9px;color:var(--accent);font-size:12px}
+.term{background:#0a111d;color:#d6e2f0;border:1px solid var(--rule);border-radius:10px;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;overflow:hidden}
+.tb{padding:8px 14px;background:rgba(255,255,255,.07);font-size:12px;color:#93a4bd}
+#out{padding:14px;height:230px;overflow-y:auto;white-space:pre-wrap}
+.tin{display:flex;gap:8px;padding:0 14px 14px}.tin span{color:#22d3ee}
+.tin input{flex:1;min-width:0;background:none;border:0;color:inherit;font:inherit;outline:0}
+.typed{font:15px ui-monospace,Menlo,Consolas,monospace;color:var(--accent);margin:-14px 0 26px;min-height:1.6em}
+.typed u{display:inline-block;width:8px;height:1em;background:var(--accent);vertical-align:-2px;margin-left:2px;animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.arch{overflow-x:auto}.arch svg{display:block;min-width:620px;width:100%;height:auto}
+.ed{stroke:var(--accent);stroke-width:1.5;opacity:.55;stroke-dasharray:5 6;animation:fl 1.2s linear infinite}@keyframes fl{to{stroke-dashoffset:-11}}
+@media (prefers-reduced-motion:reduce){.ed,.typed u{animation:none}}
+.nd{cursor:pointer;outline:0}.nd rect{fill:var(--bg);stroke:var(--rule);stroke-width:1.5;transition:stroke .2s}
+.nd text{fill:var(--ink);font:500 13px Sora,sans-serif;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.nd.on rect,.nd:hover rect,.nd:focus-visible rect{stroke:var(--accent)}
+.cf{display:grid;gap:12px;max-width:520px;margin-top:28px}
+.cf input,.cf textarea{background:var(--panel);border:1px solid var(--rule);border-radius:10px;color:var(--ink);font:inherit;padding:12px 14px;width:100%}
+.cf button{justify-self:start;cursor:pointer;font:inherit;font-weight:500}
+#pal{position:fixed;inset:0;z-index:20;background:rgba(5,10,18,.6);display:flex;justify-content:center;align-items:flex-start;padding:15vh 16px 0}#pal[hidden]{display:none}
+.pbox{width:100%;max-width:480px;background:var(--bg);border:1px solid var(--rule);border-radius:12px;overflow:hidden}
+.pbox input{width:100%;background:none;border:0;border-bottom:1px solid var(--rule);color:var(--ink);font:inherit;padding:14px 16px;outline:0}
+.pbox ul{list-style:none;margin:0;padding:6px;max-height:300px;overflow:auto}.pbox li{padding:10px 12px;border-radius:8px;cursor:pointer}.pbox li.sel{background:var(--panel);outline:1px solid var(--accent)}
+.btn,.chip,.st,.tt{box-shadow:var(--sh)}
+.hero h1{background:linear-gradient(120deg,var(--ink) 25%,var(--accent) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav a.on{color:var(--ink)}
+#top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--panel);color:var(--ink);cursor:pointer;font-size:18px;z-index:6;opacity:0;pointer-events:none;transition:opacity .3s;box-shadow:var(--sh);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}#top.show{opacity:1;pointer-events:auto}
+footer{padding:40px 0 56px;color:var(--mute);font-size:15px}
+@media (max-width:640px){dl,.proj,.tg{grid-template-columns:1fr}dt{padding-bottom:0;border-bottom:0}dd{border-top:0;padding-top:4px}.hero{min-height:74vh}}
+</style>
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div id="bar"></div>
+<button id="top" type="button" aria-label="Back to top">↑</button>
+<header class="wrap"><nav aria-label="Primary"><a href="#about">About</a><a href="#skills">Skills</a><a href="#tools">Tools</a><a href="#projects">Projects</a><a href="#contact">Contact</a><button class="tt" id="kb" type="button" aria-label="Open command palette">Jump to…</button><button class="tt" id="tt" type="button" aria-label="Toggle light or dark theme">Theme</button></nav></header>
+<main>
+<div class="wrap hero">
+  <h1>Asim Sagar Mallick</h1>
+  <p>DevOps and cloud engineer who builds, automates and secures infrastructure on Azure.</p>
+  <div class="typed" aria-hidden="true">$ <span id="typed"></span><u></u></div>
+  <div class="btns"><a class="btn main" href="#projects">See my work</a><a class="btn" href="#contact">Get in touch</a></div>
+</div>
+ 
+<div class="panel" id="about"><div class="wrap">
+  <h2>About</h2>
+  <p class="lead">I design Azure environments, automate delivery pipelines and keep cloud costs in check. I also build AI projects: I won the BPUT Hackathon and placed as 2nd runner-up at Srusti TechHack 2.0. I’m based in Bhubaneswar, Odisha.</p>
+</div></div>
+ 
+<div class="panel" id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <dl id="skillList"></dl>
+</div></div>
+ 
+<div class="panel" id="tools"><div class="wrap">
+  <h2>DevOps toolchain</h2>
+  <div id="toolList"></div>
+</div></div>
+ 
+<div class="panel" id="pipeline"><div class="wrap">
+  <h2>A typical pipeline</h2>
+  <p class="lead" style="margin-bottom:24px">From commit to production, the way I like to automate it.</p>
+  <div class="pipe" id="pipe"></div>
+</div></div>
+ 
+<div class="panel" id="architecture"><div class="wrap">
+  <h2>Reference architecture on Azure</h2>
+  <p class="lead" style="margin-bottom:20px">A typical setup. Tap a component to see what it does.</p>
+  <div class="arch"><svg id="asvg" viewBox="0 0 760 300" role="group" aria-label="Azure architecture diagram"></svg></div>
+  <p id="adesc" class="lead" style="margin-top:16px;min-height:3.4em"></p>
+</div></div>
+ 
+<div class="panel" id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <div id="projList"></div>
+</div></div>
+ 
+<div class="panel" id="terminal"><div class="wrap">
+  <h2>Terminal</h2>
+  <div class="term"><div class="tb">asim@portfolio ~ type "help"</div><div id="out" aria-live="polite"></div><div class="tin"><span>$</span><input id="cmd" autocomplete="off" spellcheck="false" aria-label="Terminal command"></div></div>
+</div></div>
+ 
+<div class="panel" id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p class="lead">Open to DevOps and cloud roles, and to hackathon teams.</p>
+  <div class="btns" style="margin-top:22px">
+    <a class="btn main" href="mailto:remuraj9040@gmail.com">Gmail</a>
+    <a class="btn" href="https://github.com/asimsagarmallick5-ux" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a class="btn" href="https://linkedin.com/in/asim-sagar-mallick-978aa2341" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <button class="btn" id="cp" type="button">Copy email</button>
+  </div>
+  <form id="cf" class="cf"><input id="cn" placeholder="Your name" aria-label="Your name" required><textarea id="cm" rows="4" placeholder="Message" aria-label="Message" required></textarea><button class="btn main" type="submit">Send via email</button></form>
+  <p id="cfh" class="lead" style="margin-top:14px;font-size:15px" hidden></p>
+  <footer>Bhubaneswar, Odisha, India</footer>
+</div></div>
+</main>
+<div id="pal" hidden><div class="pbox" role="dialog" aria-modal="true" aria-label="Command palette"><input id="pin" placeholder="Type a command…" aria-label="Command" autocomplete="off"><ul id="plist"></ul></div></div>
+ 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+// Edit this data to update the page.
+const SKILLS=[
+ ["Azure","Virtual Machines, Virtual Networks, NSGs, Storage, cost optimization"],
+ ["DevOps practice","Git and GitHub, CI/CD pipelines, infrastructure as code, monitoring"],
+ ["Languages","Python, Java, C, SQL, HTML/CSS/JavaScript"]
+];
+const PROJECTS=[
+ ["Cloud-Based Flight Data Storage and Analysis System","Under DRDO guidance","Stores flight data in the cloud and analyzes it, with a desktop application built using Qt.","Qt · Cloud"],
+ ["AI resume builder","BPUT Hackathon · winner","Builds resumes for blue-collar professionals who don’t have one.","AI"],
+ ["Tailgating detection","Srusti TechHack 2.0 · 2nd runner-up","Flags people who follow an authorized person through a controlled entry.","Computer vision"],
+ ["Factory Safety AI","BPUT Hackathon 2026","Dual-camera YOLO monitor that detects missing PPE, fire and smoke.","Python · YOLO"]
+];
+const TOOLS=[
+ ["Containers",["Docker","Kubernetes","Helm"]],
+ ["Infrastructure as code",["Terraform","Bicep","Ansible"]],
+ ["CI/CD",["Azure DevOps","GitHub Actions","Jenkins"]],
+ ["Observability",["Prometheus","Grafana","Azure Monitor"]]
+];
+const NAMES=TOOLS.flatMap(g=>g[1]);
+document.getElementById("toolList").innerHTML=TOOLS.map(g=>`<div class="tg"><h3>${g[0]}</h3><div class="chips">${g[1].map(t=>`<span class="chip">${t}</span>`).join("")}</div></div>`).join("");
+document.getElementById("skillList").innerHTML=SKILLS.map(s=>`<dt>${s[0]}</dt><dd>${s[1]}</dd>`).join("");
+document.getElementById("projList").innerHTML=PROJECTS.map(p=>`<div class="proj"><div><h3>${p[0]}</h3><div class="tag">${p[1]}</div></div><div><p>${p[2]}</p><small>${p[3]}</small></div></div>`).join("");
+ 
+(function(){
+ const canvas=document.getElementById("scene");
+ let renderer;
+ try{renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true});}catch(e){return;}
+ renderer.outputEncoding=THREE.sRGBEncoding;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.15;
+ const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(50,1,.1,100);
+ const root=new THREE.Group();scene.add(root);
+ const V=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+ scene.fog=new THREE.Fog(0x000000,13,34);
+ // studio environment so metals have something to reflect
+ const pm=new THREE.PMREMGenerator(renderer),es=new THREE.Scene();
+ es.add(new THREE.Mesh(new THREE.SphereGeometry(50,16,16),new THREE.MeshBasicMaterial({color:0x0f1a2c,side:THREE.BackSide})));
+ [[-20,20,10,0xffffff,12],[25,5,-10,0x22d3ee,9],[0,-20,20,0xb3a8ff,7]].forEach(([x,y,z,c,s])=>{const b=new THREE.Mesh(new THREE.BoxGeometry(s,s,s),new THREE.MeshBasicMaterial({color:c}));b.position.set(x,y,z);es.add(b);});
+ scene.environment=pm.fromScene(es).texture;
+ scene.add(new THREE.AmbientLight(0x88aadd,.35));
+ const sun=new THREE.DirectionalLight(0xffffff,1.1);sun.position.set(5,8,6);scene.add(sun);
+ root.add(new THREE.PointLight(0x8f84ff,2.4,16));
+ const fill=new THREE.PointLight(0x22d3ee,1.3,24);fill.position.set(-6,-1,5);scene.add(fill);
+ const labels=[],glows=[];
+ const glowTex=(()=>{const c=document.createElement("canvas");c.width=c.height=64;const x=c.getContext("2d"),g=x.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,"rgba(255,255,255,1)");g.addColorStop(.3,"rgba(255,255,255,.35)");g.addColorStop(1,"rgba(255,255,255,0)");x.fillStyle=g;x.fillRect(0,0,64,64);return new THREE.CanvasTexture(c);})();
+ function glow(s,o,warm){const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:glowTex,transparent:true,blending:THREE.AdditiveBlending,depthWrite:false,opacity:o}));sp.scale.set(s,s,1);glows.push([sp,warm]);return sp;}
+ const M={hub:new THREE.MeshPhysicalMaterial({metalness:.85,roughness:.22,clearcoat:1,clearcoatRoughness:.1,flatShading:true,emissiveIntensity:.35}),
+  shell:new THREE.MeshPhysicalMaterial({transparent:true,opacity:.14,roughness:0,metalness:.1,side:THREE.DoubleSide,depthWrite:false}),
+  body:new THREE.MeshStandardMaterial({color:0x1c2430,metalness:.85,roughness:.32}),
+  led:new THREE.MeshBasicMaterial(),cable:new THREE.MeshStandardMaterial({color:0x121c2e,metalness:.6,roughness:.4,emissiveIntensity:.5}),
+  pkt:new THREE.MeshBasicMaterial(),dust:new THREE.PointsMaterial({size:.06,transparent:true,opacity:.6,depthWrite:false}),grid:new THREE.LineBasicMaterial({transparent:true,opacity:.2})};
+ function colors(){const a=V("--accent"),w=V("--warm");M.hub.color.set(w);FR.c1.value.set(a);FR.c2.value.set(w);M.wire.color.set(a);M.core.color.set(w);M.floor.color.set(a);pulses.forEach(q=>q.mat.color.set(a));M.hub.emissive.set(w);M.shell.color.set(w);M.led.color.set(a);M.cable.emissive.set(a);M.pkt.color.set(w);M.dust.color.set(a);M.grid.color.set(a);
+  glows.forEach(g=>g[0].material.color.set(g[1]?w:a));scene.fog.color.set(V("--bg"));
+  const L=V("--light")==="1",bm=L?THREE.NormalBlending:THREE.AdditiveBlending;
+  glows.forEach(g=>{g[0].material.blending=bm;g[0].material.needsUpdate=true;});pulses.forEach(q=>{q.mat.blending=bm;q.mat.needsUpdate=true;});
+  [M.floor,FRM].forEach(m=>{m.blending=bm;m.needsUpdate=true;});M.body.color.set(L?0x8ea2bd:0x1c2430);M.dust.opacity=L?.85:.6;
+  labels.forEach(l=>l.draw());}
+ function label(text){const c=document.createElement("canvas");c.width=256;c.height=64;const x=c.getContext("2d"),tex=new THREE.CanvasTexture(c);
+  const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:tex,transparent:true,depthTest:false,fog:false}));sp.scale.set(2.4,.6,1);
+  sp.draw=()=>{x.clearRect(0,0,256,64);x.fillStyle=V("--panel");x.beginPath();x.moveTo(30,10);x.arcTo(246,10,246,54,22);x.arcTo(246,54,10,54,22);x.arcTo(10,54,10,10,22);x.arcTo(10,10,246,10,22);x.fill();
+   x.font="500 26px 'IBM Plex Sans',sans-serif";x.textAlign="center";x.fillStyle=V("--ink");x.fillText(text,128,41);tex.needsUpdate=true;};
+  sp.draw();labels.push(sp);return sp;}
+ if(document.fonts)document.fonts.ready.then(()=>labels.forEach(l=>l.draw()));
+ // hub: faceted metal core inside a glass shell, with an orbit ring
+ const hub=new THREE.Mesh(new THREE.IcosahedronGeometry(1,1),M.hub);root.add(hub);
+ M.wire=new THREE.MeshBasicMaterial({wireframe:true,transparent:true,opacity:.55});hub.add(new THREE.Mesh(new THREE.IcosahedronGeometry(1.04,1),M.wire));
+ M.core=new THREE.MeshBasicMaterial();const core=new THREE.Mesh(new THREE.SphereGeometry(.42,24,16),M.core);root.add(core);
+ const shell=new THREE.Mesh(new THREE.SphereGeometry(1.5,32,24),M.shell);root.add(shell);
+ // fresnel rim glow around the shell
+ const FR={c1:{value:new THREE.Color()},c2:{value:new THREE.Color()}};
+ const FRM=new THREE.ShaderMaterial({uniforms:FR,transparent:true,blending:THREE.AdditiveBlending,depthWrite:false,
+  vertexShader:"varying vec3 vN,vV;void main(){vN=normalize(normalMatrix*normal);vec4 mv=modelViewMatrix*vec4(position,1.);vV=-mv.xyz;gl_Position=projectionMatrix*mv;}",
+  fragmentShader:"uniform vec3 c1,c2;varying vec3 vN,vV;void main(){float f=pow(1.-abs(dot(normalize(vN),normalize(vV))),2.2);gl_FragColor=vec4(mix(c1,c2,f),f);}"});root.add(new THREE.Mesh(new THREE.SphereGeometry(1.62,48,32),FRM));
+ // gyroscope rings with orbiting satellites
+ const rings=[];
+ [[2.1,Math.PI/2.4,0],[2.6,Math.PI/3,.9],[3.05,Math.PI/1.9,-.8]].forEach(([r,tx,ty])=>{const gp=new THREE.Group();gp.rotation.set(tx,ty,0);root.add(gp);
+  const t=new THREE.Mesh(new THREE.TorusGeometry(r,.012,8,128),M.led);gp.add(t);
+  const s=new THREE.Mesh(new THREE.OctahedronGeometry(.1),M.pkt);s.position.x=r;t.add(s);s.add(glow(.7,.7,true));rings.push(t);});
+ // pulses radiating from the hub
+ const pulses=[0,.5].map(t=>{const mat=new THREE.MeshBasicMaterial({transparent:true,blending:THREE.AdditiveBlending,side:THREE.DoubleSide,depthWrite:false}),
+  m=new THREE.Mesh(new THREE.RingGeometry(1.5,1.56,80),mat);m.rotation.x=-Math.PI/2.2;root.add(m);return{m,mat,t};});
+ root.add(glow(7,.55,true));
+ // servers on two rings, linked to the hub by cables carrying packets
+ const strips=[],pk=[],bob=[];let k=0;
+ [[3.2,8,0],[4.9,12,.4]].forEach(([r,n,off],ri)=>{for(let i=0;i<n;i++){
+  const a=i/n*Math.PI*2+off,p=new THREE.Vector3(Math.cos(a)*r,Math.sin(i*1.7+ri)*1.3,Math.sin(a)*r);
+  const g=new THREE.Group();g.position.copy(p);g.lookAt(p.x*2,p.y,p.z*2);root.add(g);
+  g.add(new THREE.Mesh(new THREE.BoxGeometry(.5,.8,.36),M.body));
+  const pl=new THREE.Mesh(new THREE.CylinderGeometry(.46,.5,.07,6),M.body);pl.position.y=-.5;g.add(pl);
+  const hr=new THREE.Mesh(new THREE.TorusGeometry(.5,.012,6,6),M.led);hr.rotation.set(Math.PI/2,0,Math.PI/6);hr.position.y=-.46;g.add(hr);bob.push([g,p.y,i+ri*8]);
+  [.22,.05,-.12].forEach(y=>{const s=new THREE.Mesh(new THREE.BoxGeometry(.34,.04,.02),M.led);s.position.set(0,y,.19);g.add(s);strips.push(s);});
+  const gl=glow(1.3,.45,false);gl.position.z=.3;g.add(gl);
+  if(NAMES[k]){const l=label(NAMES[k]);l.position.copy(p).add(new THREE.Vector3(0,.85,0));root.add(l);}k++;
+  const c=new THREE.CatmullRomCurve3([p.clone().normalize().multiplyScalar(1.05),p.clone().multiplyScalar(.5).add(new THREE.Vector3(0,-.6,0)),p.clone().multiplyScalar(.93)]);
+  root.add(new THREE.Mesh(new THREE.TubeGeometry(c,24,.025,6),M.cable));
+  const d=new THREE.Mesh(new THREE.SphereGeometry(.06,8,8),M.pkt);d.add(glow(.6,.8,true));root.add(d);
+  pk.push({d,c,t:Math.random(),s:.15+Math.random()*.25});
+ }});
+ const dp=[];for(let i=0;i<700;i++){const v=new THREE.Vector3(Math.random()-.5,Math.random()-.5,Math.random()-.5).normalize().multiplyScalar(3+Math.random()*7);dp.push(v.x,v.y,v.z);}
+ const dg=new THREE.BufferGeometry();dg.setAttribute("position",new THREE.Float32BufferAttribute(dp,3));const dust=new THREE.Points(dg,M.dust);root.add(dust);
+ const grid=new THREE.GridHelper(36,36);grid.material=M.grid;grid.position.y=-3.6;scene.add(grid);
+ M.floor=new THREE.MeshBasicMaterial({map:glowTex,transparent:true,opacity:.55,blending:THREE.AdditiveBlending,depthWrite:false});
+ const floor=new THREE.Mesh(new THREE.PlaneGeometry(26,26),M.floor);floor.rotation.x=-Math.PI/2;floor.position.y=-3.58;scene.add(floor);
+ colors();matchMedia("(prefers-color-scheme: light)").addEventListener("change",()=>setTimeout(colors,50));addEventListener("themechange",colors);
+ let w=0,h=0,mx=0,my=0,sy=0,base=0,ry=0,last=0,time=0;
+ function size(){w=innerWidth;h=innerHeight;renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();
+  root.position.x=grid.position.x=floor.position.x=w>760?2.6:0;cam.position.set(0,1.8,w>760?11.5:15);}
+ addEventListener("resize",size);size();
+ addEventListener("pointermove",e=>{mx=e.clientX/w-.5;my=e.clientY/h-.5;});
+ addEventListener("scroll",()=>{sy=scrollY/Math.max(1,document.body.scrollHeight-h);},{passive:true});
+ function frame(t){
+  const dt=Math.min((t-last)/1000,.05);last=t;
+  if(!reduce){time+=dt;base+=dt*.1;hub.rotation.y+=dt*.25;hub.rotation.x+=dt*.15;shell.rotation.y-=dt*.1;dust.rotation.y+=dt*.02;
+   strips.forEach((s,i)=>{s.scale.x=.45+.55*Math.abs(Math.sin(time*2+i*1.3));});
+   pk.forEach(o=>{o.t=(o.t+dt*o.s)%1;o.d.position.copy(o.c.getPoint(o.t));});
+   bob.forEach(b=>{b[0].position.y=b[1]+Math.sin(time*.8+b[2])*.12;});
+   rings.forEach((r,i)=>{r.rotation.z+=dt*(.35+i*.2)*(i%2?-1:1);});
+   pulses.forEach(q=>{q.t=(q.t+dt*.3)%1;q.m.scale.setScalar(1+q.t*3.4);q.mat.opacity=(1-q.t)*.55;});
+   core.scale.setScalar(1+Math.sin(time*2)*.06);}
+  ry+=((base+sy*2.5+mx*.4)-ry)*.08;root.rotation.y=ry;
+  root.rotation.x+=((my*.15+sy*.25)-root.rotation.x)*.05;
+  cam.position.x+=(mx*2-cam.position.x)*.04;
+  cam.position.y+=((1.8-my*1.5-sy*3)-cam.position.y)*.04;
+  cam.lookAt(w>760?1.6:0,-sy*1.5,0);
+  renderer.render(scene,cam);
+  requestAnimationFrame(frame);
+ }
+ requestAnimationFrame(frame);
+})();
+(function(){
+ const R=document.documentElement,$=id=>document.getElementById(id),reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ // theme toggle (remembered when storage is available)
+ try{const s=localStorage.getItem("theme");if(s){R.dataset.theme=s;dispatchEvent(new Event("themechange"));}}catch(e){}
+ $("tt").onclick=()=>{const dark=R.dataset.theme?R.dataset.theme==="dark":!matchMedia("(prefers-color-scheme: light)").matches;
+  R.dataset.theme=dark?"light":"dark";try{localStorage.setItem("theme",R.dataset.theme);}catch(e){}dispatchEvent(new Event("themechange"));};
+ // scroll progress and reveal
+ const bar=$("bar");addEventListener("scroll",()=>{bar.style.width=(scrollY/Math.max(1,document.body.scrollHeight-innerHeight)*100)+"%";},{passive:true});
+ if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.12});
+  document.querySelectorAll(".panel .wrap > *").forEach(el=>{el.classList.add("rv");io.observe(el);});}
+ // animated CI/CD pipeline
+ const ST=[["Commit","push to Git"],["Build","container image"],["Test","automated checks"],["Scan","security checks"],["Deploy","release to Azure"]];
+ const pipe=$("pipe");pipe.innerHTML=ST.map(s=>`<div class="st">${s[0]}<b>${s[1]}</b><i></i></div>`).join("");
+ const els=[...pipe.children];
+ function run(){els.forEach(e=>{e.className="st";e.lastChild.style.transition="none";e.lastChild.style.width="0";});let i=0;
+  (function step(){if(i>=els.length){setTimeout(run,3000);return;}const e=els[i],f=e.lastChild;e.classList.add("run");
+   setTimeout(()=>{f.style.transition="width .9s linear";f.style.width="100%";},30);
+   setTimeout(()=>{e.classList.remove("run");e.classList.add("ok");i++;step();},1000);})();}
+ if(reduce)els.forEach(e=>e.classList.add("ok"));else run();
+ // interactive terminal
+ const out=$("out"),inp=$("cmd"),hist=[];let hi=0;
+ const CONTACT={email:"you@example.com",github:"github.com/your-handle",linkedin:"linkedin.com/in/your-handle"};
+ const CMDS={
+  help:()=>"Commands: whoami, skills, tools, projects, contact, ls, neofetch, date, theme, clear\nTry: sudo hire me",
+  ls:()=>"about  skills  tools  pipeline  architecture  projects  terminal  contact",
+  neofetch:()=>"asim@portfolio\n--------------\nRole:   DevOps and cloud engineer\nCloud:  Azure\nTools:  "+NAMES.slice(0,6).join(", ")+"\nShell:  portfolio-sh 1.0\nTheme:  "+(R.dataset.theme||"auto"),
+  date:()=>new Date().toString(),
+  theme:()=>{$("tt").click();return "Theme toggled.";},
+  "sudo hire me":()=>"[sudo] password for recruiter: ********\nPermission granted. Let's talk: "+CONTACT.email,
+  whoami:()=>"Asim Sagar Mallick\nDevOps and cloud engineer · Azure · Bhubaneswar, India",
+  skills:()=>SKILLS.map(s=>s[0].padEnd(16)+s[1]).join("\n"),
+  tools:()=>TOOLS.map(g=>g[0].padEnd(24)+g[1].join(", ")).join("\n"),
+  projects:()=>PROJECTS.map(p=>"• "+p[0]+" ("+p[1]+")").join("\n"),
+  contact:()=>Object.entries(CONTACT).map(e=>e[0].padEnd(10)+e[1]).join("\n")};
+ function print(t){out.textContent+=t+"\n";out.scrollTop=out.scrollHeight;}
+ print('Welcome. Type "help" to list commands.');
+ inp.addEventListener("keydown",e=>{
+  if(e.key==="Enter"){const c=inp.value.trim().toLowerCase();inp.value="";if(!c)return;hist.push(c);hi=hist.length;print("$ "+c);
+   if(c==="clear")out.textContent="";else print(CMDS[c]?CMDS[c]():"command not found: "+c+' (try "help")');}
+  else if(e.key==="ArrowUp"&&hist.length){hi=Math.max(0,hi-1);inp.value=hist[hi];e.preventDefault();}
+  else if(e.key==="ArrowDown"){hi=Math.min(hist.length,hi+1);inp.value=hist[hi]||"";e.preventDefault();}});
+})();
+(function(){
+ const $=id=>document.getElementById(id),reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const email=document.querySelector('a[href^="mailto:"]').getAttribute("href").slice(7);
+ // typed shell commands in the hero
+ const CM=["az group create -n portfolio-rg","terraform apply -auto-approve","kubectl rollout status deploy/web","git push origin main"],ty=$("typed");
+ if(reduce)ty.textContent=CM[0];else{let ci=0,n=0,del=false;(function tick(){const c=CM[ci];ty.textContent=c.slice(0,n);let d=del?25:60;
+  if(!del&&n===c.length){del=true;d=1400;}else if(del&&n===0){del=false;ci=(ci+1)%CM.length;d=300;}else n+=del?-1:1;setTimeout(tick,d);})();}
+ // interactive Azure architecture
+ const NS="http://www.w3.org/2000/svg",svg=$("asvg"),ad=$("adesc");
+ const N={users:[60,130,"Users","Visitors and clients reaching the application from anywhere."],
+  fd:[200,130,"Front Door","Global entry point with TLS, WAF protection and routing to the nearest healthy backend."],
+  aks:[360,130,"AKS","Managed Kubernetes running the containerized services, with autoscaling and rolling updates."],
+  sql:[540,50,"Azure SQL","Managed relational database with automatic backups and high availability."],
+  st:[540,190,"Storage","Blob storage for files, logs and static assets."],
+  kv:[690,130,"Key Vault","Keeps secrets, keys and certificates out of code and pipelines."],
+  pipe:[200,250,"Azure DevOps","CI/CD pipelines that build, test, scan and deploy on every commit."],
+  acr:[360,250,"ACR","Private container registry holding versioned images."],
+  mon:[540,270,"Monitor","Metrics, logs and alerts across the whole stack."]};
+ const E=[["users","fd"],["fd","aks"],["aks","sql"],["aks","st"],["aks","kv"],["pipe","acr"],["acr","aks"],["aks","mon"]];
+ const mk=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e;};
+ E.forEach(([a,b])=>mk("line",{class:"ed",x1:N[a][0],y1:N[a][1],x2:N[b][0],y2:N[b][1]}));
+ const gs={};
+ function pick(id){for(const k in gs)gs[k].classList.toggle("on",k===id);ad.textContent=N[id][2]+": "+N[id][3];}
+ for(const id in N){const x=N[id][0],y=N[id][1],g=mk("g",{class:"nd",tabindex:"0",role:"button","aria-label":N[id][2]});
+  mk("rect",{x:x-55,y:y-22,width:110,height:44,rx:8},g);mk("text",{x:x,y:y},g).textContent=N[id][2];
+  g.addEventListener("click",()=>pick(id));g.addEventListener("focus",()=>pick(id));g.addEventListener("mouseenter",()=>pick(id));
+  g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pick(id);}});gs[id]=g;}
+ pick("aks");
+ // contact form (opens the visitor's mail app) and copy email
+ $("cf").addEventListener("submit",e=>{e.preventDefault();const su=encodeURIComponent("Portfolio message from "+$("cn").value.trim()),bd=encodeURIComponent($("cm").value.trim());
+  const a=document.createElement("a");a.href="mailto:"+email+"?subject="+su+"&body="+bd;a.click();
+  const h=$("cfh");h.hidden=false;h.innerHTML='If your mail app did not open, <a href="https://mail.google.com/mail/?view=cm&amp;to='+encodeURIComponent(email)+'&amp;su='+su+'&amp;body='+bd+'" target="_blank" rel="noopener noreferrer">send it with Gmail</a> or use the Copy email button.';});
+ $("cp").onclick=async()=>{const b=$("cp");try{await navigator.clipboard.writeText(email);b.textContent="Copied";}catch(e){b.textContent=email;}setTimeout(()=>{b.textContent="Copy email";},2000);};
+ // command palette (Ctrl/Cmd+K)
+ const pal=$("pal"),pin=$("pin"),pl=$("plist");let sel=0,items=[];
+ const go=id=>()=>$(id).scrollIntoView({behavior:reduce?"auto":"smooth"});
+ const ACT=[["Go to About",go("about")],["Go to Skills",go("skills")],["Go to Tools",go("tools")],["Go to Pipeline",go("pipeline")],["Go to Architecture",go("architecture")],["Go to Projects",go("projects")],["Go to Terminal",go("terminal")],["Go to Contact",go("contact")],["Toggle theme",()=>$("tt").click()],["Copy email",()=>$("cp").click()],["Open GitHub",()=>window.open(document.querySelector('a[href*="github.com"]').href,"_blank","noopener")]];
+ function draw(){const q=pin.value.toLowerCase();items=ACT.filter(a=>a[0].toLowerCase().includes(q));sel=Math.min(sel,Math.max(0,items.length-1));
+  pl.innerHTML=items.map((a,i)=>`<li class="${i===sel?"sel":""}" data-i="${i}">${a[0]}</li>`).join("");}
+ function show(v){pal.hidden=!v;if(v){pin.value="";sel=0;draw();pin.focus();}}
+ function runSel(){const a=items[sel];if(a){show(false);a[1]();}}
+ pin.addEventListener("input",()=>{sel=0;draw();});
+ pin.addEventListener("keydown",e=>{if(e.key==="ArrowDown"){sel=Math.min(items.length-1,sel+1);draw();e.preventDefault();}else if(e.key==="ArrowUp"){sel=Math.max(0,sel-1);draw();e.preventDefault();}else if(e.key==="Enter")runSel();});
+ pl.addEventListener("click",e=>{const li=e.target.closest("li");if(li){sel=+li.dataset.i;runSel();}});
+ pal.addEventListener("click",e=>{if(e.target===pal)show(false);});
+ addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"){e.preventDefault();show(pal.hidden);}else if(e.key==="Escape"&&!pal.hidden)show(false);});
+ $("kb").onclick=()=>show(true);
+})();
+(function(){
+ const $=id=>document.getElementById(id),reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ // scrollspy and back-to-top
+ const links=[...document.querySelectorAll("nav a")];
+ if("IntersectionObserver" in window){const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id));}),{rootMargin:"-40% 0px -55% 0px"});
+  document.querySelectorAll(".panel[id]").forEach(el=>so.observe(el));}
+ const tb=$("top");addEventListener("scroll",()=>{tb.classList.toggle("show",scrollY>800);},{passive:true});
+ tb.onclick=()=>scrollTo({top:0,behavior:reduce?"auto":"smooth"});
+})();
+</script>
+</body>
+</html>
+
